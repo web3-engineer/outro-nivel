@@ -70,7 +70,7 @@ export default function Navbar() {
                 {/* 🔹 LOGO TEXTUAL WEB3 */}
                 <Link href="/" onClick={(e) => handleLinkClick(e, "home")} className="mr-2 transition-transform hover:scale-105">
                     <span className="font-serif font-bold text-xl tracking-[0.2em] text-black dark:text-white">
-                        
+                        <img src="/outro-nivel-nav-logo.png" alt="Outro Nivel Logo" className="w-12 h-12 object-contain dark:brightness-0 dark:invert" />
                     </span>
                 </Link>
 
@@ -80,31 +80,31 @@ export default function Navbar() {
                             ? "text-blue-600 dark:text-blue-400 font-bold"
                             : "text-black/60 dark:text-white/50 hover:text-black dark:hover:text-white"
                             }`}>
-                        Protocolo
+                        O Outro Nivel
                     </Link>
 
                     {/* 🔹 DROPDOWN DOS CARTÕES / TIERS */}
                     <div className="relative group py-2">
-                        <Link href="/#tiers" onClick={(e) => handleLinkClick(e, "tiers")}
-                            className={`transition-all duration-300 ${pathname === "/" && activeSection === "tiers"
+                        <Link href="/#servicos" onClick={(e) => handleLinkClick(e, "servicos")}
+                            className={`transition-all duration-300 ${pathname === "/" && activeSection === "servicos"
                                 ? "text-blue-600 dark:text-blue-400 font-bold"
                                 : "text-black/60 dark:text-white/50 hover:text-black dark:hover:text-white"
                                 }`}>
-                            Cartões
+                            Serviços
                         </Link>
                         <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
                             <div className="flex flex-col w-48 p-2 rounded-2xl bg-white/80 dark:bg-zinc-900/80 backdrop-blur-xl border border-white/50 dark:border-white/10 shadow-2xl">
-                                <Link href="/#tiers" onClick={(e) => handleLinkClick(e, "tiers")} className="px-4 py-2.5 text-xs font-medium rounded-xl text-black/70 dark:text-white/60 hover:bg-black/5 dark:hover:bg-white/10 transition-colors flex justify-between">
-                                    Standard <span>1.5%</span>
+                                <Link href="/#servicos" onClick={(e) => handleLinkClick(e, "servicos")} className="px-4 py-2.5 text-xs font-medium rounded-xl text-black/70 dark:text-white/60 hover:bg-black/5 dark:hover:bg-white/10 transition-colors flex justify-between">
+                                    Lite
+                                </Link>
+                                <Link href="/#servicos" onClick={(e) => handleLinkClick(e, "servicos")} className="px-4 py-2.5 text-xs font-medium rounded-xl text-black/70 dark:text-white/60 hover:bg-black/5 dark:hover:bg-white/10 transition-colors flex justify-between">
+                                    Plus
                                 </Link>
                                 <Link href="/#tiers" onClick={(e) => handleLinkClick(e, "tiers")} className="px-4 py-2.5 text-xs font-medium rounded-xl text-black/70 dark:text-white/60 hover:bg-black/5 dark:hover:bg-white/10 transition-colors flex justify-between">
-                                    Gold <span>3.0%</span>
-                                </Link>
-                                <Link href="/#tiers" onClick={(e) => handleLinkClick(e, "tiers")} className="px-4 py-2.5 text-xs font-medium rounded-xl text-black/70 dark:text-white/60 hover:bg-black/5 dark:hover:bg-white/10 transition-colors flex justify-between">
-                                    Platinum <span>5.0%</span>
+                                    Premium
                                 </Link>
                                 <Link href="/#tiers" onClick={(e) => handleLinkClick(e, "tiers")} className="px-4 py-2.5 text-xs font-medium rounded-xl text-purple-600 dark:text-purple-400 hover:bg-black/5 dark:hover:bg-white/10 transition-colors flex justify-between">
-                                    Obsidian <span>8.0%</span>
+                                    Gold
                                 </Link>
                             </div>
                         </div>
@@ -115,11 +115,11 @@ export default function Navbar() {
                             ? "text-blue-600 dark:text-blue-400 font-bold"
                             : "text-black/60 dark:text-white/50 hover:text-black dark:hover:text-white"
                             }`}>
-                        Tecnologia
+                        Equipe
                     </Link>
 
                     <Link href="/whitepaper" className={`transition-all ${pathname === "/whitepaper" ? "text-blue-600 dark:text-blue-400 font-bold" : "text-black/60 dark:text-white/50 hover:text-black dark:hover:text-white"}`}>
-                        Whitepaper
+                        Tecnologia
                     </Link>
                 </div>
 
@@ -130,7 +130,7 @@ export default function Navbar() {
 
                     {/* 🔹 BOTÃO LAUNCH APP (Crypto style) */}
                     <button className="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2.5 rounded-full text-[12px] font-bold hover:scale-105 transition-all shadow-[0_0_15px_rgba(37,99,235,0.3)] hover:shadow-[0_0_25px_rgba(37,99,235,0.5)]">
-                        Launch App
+                        Entrar
                     </button>
                 </div>
             </div>

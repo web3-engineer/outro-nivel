@@ -35,7 +35,7 @@ export function Preloader() {
                 {/* Logo do Azzuro */}
                 <div className="animate-blur-reveal text-center">
                     <span className="text-4xl md:text-6xl font-bold tracking-[0.3em] text-emerald-400">
-                        <img src="azzuro-logo.png" alt="Logo" />
+                        <img src="outro-nivel.png" alt="Logo" />
                     </span>
                 </div>
 
