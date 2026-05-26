@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/src/components/navbar";
 
-// 1. Restauramos a fonte Geist original para não quebrar seu Tailwind!
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -15,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nexus Protocol | Web3 Cashback",
-  description: "O primeiro protocolo de cashback descentralizado com yield passivo na Web3.",
+  title: "AgroIA | Inteligência Artificial para o Campo",
+  description: "Agente de IA que lê, interpreta e responde perguntas sobre sua planilha de adubação e correção de solo. Powered by Google Gemini.",
 };
 
 export default function RootLayout({
@@ -44,13 +43,13 @@ export default function RootLayout({
         }} />
       </head>
 
-      {/* 2. Mantivemos apenas as cores de fundo atualizadas para o modo Web3 */}
-      <body className="min-h-full flex flex-col bg-[#F8FAFC] dark:bg-[#050505] text-slate-900 dark:text-slate-100 selection:bg-blue-300 dark:selection:bg-blue-900 transition-colors duration-500 overflow-x-hidden font-sans">
+      <body className="min-h-full flex flex-col bg-green-50 dark:bg-[#071a0e] text-green-950 dark:text-green-50 selection:bg-green-300 dark:selection:bg-green-900 transition-colors duration-500 overflow-x-hidden font-sans">
 
-        {/* 3. Luzes de Fundo (Glow) Liquid Glass em Ciano/Azul */}
+        {/* Luzes de Fundo — Verde Campo / Terra */}
         <div className="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
-          <div className="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vh] rounded-full bg-cyan-400/20 dark:bg-blue-600/10 blur-[120px] md:blur-[160px]" />
-          <div className="absolute bottom-[-10%] right-[-10%] w-[50vw] h-[50vh] rounded-full bg-blue-500/15 dark:bg-indigo-900/15 blur-[100px] md:blur-[140px]" />
+          <div className="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vh] rounded-full bg-green-400/20 dark:bg-green-800/15 blur-[140px]" />
+          <div className="absolute bottom-[-10%] right-[-10%] w-[50vw] h-[50vh] rounded-full bg-lime-300/15 dark:bg-green-950/30 blur-[120px]" />
+          <div className="absolute top-[40%] right-[20%] w-[30vw] h-[30vh] rounded-full bg-yellow-200/10 dark:bg-yellow-900/10 blur-[100px]" />
         </div>
 
         <Navbar />
